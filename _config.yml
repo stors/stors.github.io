@@ -1,4 +1,10 @@
 theme: minimal-mistakes-jekyll
+# Hashes allow the theme's no-js class switch and its share-button click handler.
+content_security_policy: >-
+  default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline';
+  script-src 'self' 'sha256-+epBtFGV3dJXoqlmFMhMB9HfsCLu+rntY8T5OHrdzVw=';
+  script-src-attr 'unsafe-hashes' 'sha256-t8z2ToQ3KyHdBbRHus6Na3ApjR1Sj6rIk0qDQKpQM5A=';
+  object-src 'none'; base-uri 'self'
 
 # Welcome to Jekyll!
 #

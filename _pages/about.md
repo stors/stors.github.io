@@ -21,7 +21,7 @@ Germany
 
 Email: [Show email address](https://mailhide.io/e/3VB18eZK)<br/>
 
-## Privacy
+## Privacy Notice
 
 Under Art. 13 of the General Data Protection Regulation (GDPR), I inform you about the processing of your personal data in connection with this website. GitHub Pages hosts the website. This website does not set cookies, does not use analytics or tracking, and does not load content from other servers.
 

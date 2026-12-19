@@ -28,10 +28,10 @@ Under Art. 13 of the General Data Protection Regulation (GDPR), I inform you abo
 | Topic | Information |
 |:------|:------------|
 | Controller | Prof. Dr. Natalie Stors, Rödelheimer Str. 1, 65760 Eschborn, Germany, email: see [Contact](#contact) |
-| Purpose | Delivering this website to your browser and, at GitHub, protecting the servers against attacks |
+| Purpose | Delivering this website to your browser. GitHub also logs the IP address to protect its servers against attacks. |
 | Legal basis | Art. 6(1)(f) GDPR. My legitimate interest is to present my research and teaching on a website that is reliable and secure. |
 | Data | The IP address of your device. |
-| Recipient | GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA, which hosts this website. According to GitHub, the IP address of each visitor "is logged and stored for security purposes". I do not have access to these logs. |
+| Recipient | GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA, which hosts this website. [According to GitHub](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection), the IP address of each visitor "is logged and stored for security purposes". I do not have access to these logs. |
 | Transfer outside the EU | GitHub processes the data in the USA. GitHub, Inc. is certified under the [EU-U.S. Data Privacy Framework](https://www.dataprivacyframework.gov/participant/6174), and the transfer is based on the adequacy decision of the European Commission of 10 July 2023 (Art. 45 GDPR). |
 | Storage period | GitHub does not publish how long it keeps its logs. According to the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), the period depends on the purpose of the collection and on legal obligations. |
 | Your rights | I cannot look up or delete entries in the logs of GitHub. You can complain to the Hessian Data Protection Commissioner (Art. 77 GDPR). |

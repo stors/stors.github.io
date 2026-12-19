@@ -3,6 +3,10 @@ title: About
 permalink: /about/
 ---
 
+## Short Bio
+
+Natalie Stors is a Professor of Tourism Management at Harz University of Applied Sciences in Wernigerode, Germany. Her research interests include destination development, tourism policy, sustainability, and market research, with a particular focus on urban tourism. In recent projects, she has measured the ecological and socio-economic impacts of tourism, such as greenhouse gas emissions and regional value creation. Before joining Hochschule Harz, she headed market research at the German National Tourist Board and was a postdoctoral researcher at the University of Trier.
+
 ## Information according to § 5 DDG
 
 Prof. Dr. Natalie Stors<br/>
